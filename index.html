@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MotoCare - Service Booking Management</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Bagian Navbar -->
+  <header class="navbar">
+    <div class="container navbar-isi">
+      <a href="index.html" class="logo">🔧 MotoCare</a>
+
+      <!-- Tombol menu khusus tampilan smartphone -->
+      <button type="button" class="menu-toggle" id="menuToggle" aria-label="Buka menu">☰</button>
+
+      <nav class="nav-menu" id="navMenu">
+        <a href="index.html" class="aktif">Beranda</a>
+        <a href="layanan.html">Layanan</a>
+        <a href="booking.html">Booking Servis</a>
+        <a href="status.html">Status Servis</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+        <!-- Menampilkan judul dan informasi utama bengkel -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <h1>Servis motor tanpa antre lama</h1>
+          <p>MotoCare adalah bengkel motor dengan mekanik berpengalaman. Pilih layanan, tentukan jadwal, lalu pantau pengerjaannya dari website.</p>
+          <a href="booking.html" class="btn">Booking Sekarang</a>
+        </div>
+
+        <!-- Panel informasi di sisi kanan hero -->
+        <div class="hero-panel">
+          <h3>Booking dalam 3 langkah</h3>
+          <ol>
+            <li><span>1</span> Pilih layanan servis</li>
+            <li><span>2</span> Tentukan tanggal dan jam</li>
+            <li><span>3</span> Pantau status dengan kode booking</li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- Kotak info singkat di bawah hero -->
+    <section class="strip">
+      <div class="container grid">
+        <div class="strip-item"><span>📅</span><div><strong>Booking Online</strong><br>Pesan kapan saja</div></div>
+        <div class="strip-item"><span>🔧</span><div><strong>Mekanik Berpengalaman</strong><br>Dikerjakan teliti</div></div>
+        <div class="strip-item"><span>🕗</span><div><strong>08.00 - 17.00</strong><br>Senin - Sabtu</div></div>
+        <div class="strip-item"><span>📋</span><div><strong>Pantau Status</strong><br>Lewat kode booking</div></div>
+      </div>
+    </section>
+
+    <!-- Menampilkan alasan memilih bengkel -->
+    <section class="section">
+      <div class="container">
+        <h2>Keunggulan Bengkel</h2>
+        <div class="grid">
+          <article class="card">
+            <h3>👨‍🔧 Mekanik Berpengalaman</h3>
+            <p>Motor ditangani mekanik yang terbiasa mengerjakan berbagai merek.</p>
+          </article>
+          <article class="card">
+            <h3>⚙️ Suku Cadang Asli</h3>
+            <p>Penggantian komponen menggunakan suku cadang berkualitas.</p>
+          </article>
+          <article class="card">
+            <h3>📅 Jadwal Pasti</h3>
+            <p>Pilih sendiri tanggal dan jam servis sesuai waktu Anda.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Menampilkan layanan yang sering dipesan -->
+    <section class="section section-abu">
+      <div class="container">
+        <h2>Layanan Unggulan</h2>
+        <div class="grid">
+          <article class="card">
+            <h3>Servis Ringan</h3>
+            <p>Pemeriksaan dan penyetelan dasar untuk perawatan rutin.</p>
+            <p class="harga">Rp60.000</p>
+            <a href="booking.html?layanan=servis-ringan" class="btn">Booking</a>
+          </article>
+          <article class="card">
+            <h3>Servis Lengkap</h3>
+            <p>Pemeriksaan menyeluruh pada mesin, rem, dan kelistrikan.</p>
+            <p class="harga">Rp150.000</p>
+            <a href="booking.html?layanan=servis-lengkap" class="btn">Booking</a>
+          </article>
+          <article class="card">
+            <h3>Ganti Oli</h3>
+            <p>Penggantian oli mesin agar performa motor tetap terjaga.</p>
+            <p class="harga">Rp55.000</p>
+            <a href="booking.html?layanan=ganti-oli" class="btn">Booking</a>
+          </article>
+        </div>
+        <p class="tengah"><a href="layanan.html">Lihat semua layanan</a></p>
+      </div>
+    </section>
+
+        <!-- Bagian Bantuan -->
+    <section class="section">
+      <div class="container">
+        <h2>Ada yang Bisa Kami Bantu?</h2>
+        <br>
+
+        <details class="card">
+          <summary>⏱️ Berapa lama proses servisnya?</summary>
+          <p>Tergantung jenis layanannya, Sobat MotoCare! Yang pasti, setiap motor kami kerjakan dengan teliti 
+            dan sepenuh hati, supaya hasilnya maksimal!</p>
+        </details>
+        <br>
+
+        <details class="card">
+          <summary>☕ Bisa ditunggu?</summary>
+          <p>Tentu bisa! Kami memberikan ruang tunggu yang nyaman 
+            dan kafe untuk ngopi santai. Motor dirawat, Anda pun rehat.</p>
+        </details>
+        <br>
+
+        <details class="card">
+          <summary>📅 Apakah harus booking terlebih dahulu?</summary>
+          <p>Sangat kami sarankan, Sobat MotoCare! Pilih jadwal yang paling pas
+            dan rencana servis Anda langsung tercatat.</p>
+        </details>
+        <br>
+
+        <details class="card">
+          <summary>🔍 Bagaimana jika lupa kode booking?</summary>
+          <p>Tenang, jangan panik! Cukup buka halaman Status Servis di perangkat dan browser yang sama, 
+            semua booking Anda sudah tercatat di sana!</p>
+        </details>
+        <br>
+
+        <details class="card">
+          <summary>💰 Apakah ada biaya tambahan?</summary>
+          <p>Tenang, Sobat MotoCare! Harga yang tertera sudah bersih, tanpa biaya tambahan lagi. Servis nyaman, dompet pun aman! 😄✨</p>
+        </details>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Bagian Footer -->
+  <footer class="footer">
+    <div class="container">
+      <h3>MotoCare</h3>
+      <p>📍 Jl. Kayangan Sawit, Ruko Tambang No.9, Serang</p>
+      <p>🕗 Buka Senin - Sabtu, 08.00 - 17.00</p>
+      <p>
+        <a href="https://wa.me/6281200000000" target="_blank">💬 WhatsApp</a> |
+        <a href="https://www.instagram.com/MotoCare_SerangSawit" target="_blank">📷 Instagram</a> |
+        <a href="https://www.tiktok.com/MotoCare_SerangSawit" target="_blank">🎵 TikTok</a>
+      </p>
+      <p>&copy; 2026 MotoCare</p>
+    </div>
+  </footer>
+
+  <!-- Library jQuery -->
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <!-- File JavaScript utama -->
+  <script src="script.js"></script>
+</body>
+</html>

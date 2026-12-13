@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Booking Servis - MotoCare</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Bagian Navbar -->
+  <header class="navbar">
+    <div class="container navbar-isi">
+      <a href="index.html" class="logo">🔧 MotoCare</a>
+
+      <!-- Tombol menu khusus tampilan smartphone -->
+      <button type="button" class="menu-toggle" id="menuToggle" aria-label="Buka menu">☰</button>
+
+      <nav class="nav-menu" id="navMenu">
+        <a href="index.html">Beranda</a>
+        <a href="layanan.html">Layanan</a>
+        <a href="booking.html" class="aktif">Booking Servis</a>
+        <a href="status.html">Status Servis</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- Bagian Form Booking -->
+    <section class="section">
+      <div class="container container-form">
+        <h1>Booking Servis</h1>
+        <p>Kolom bertanda * wajib diisi.</p>
+
+        <!-- validasi dikerjakan sendiri oleh JavaScript -->
+        <form id="formBooking" class="form" novalidate>
+
+          <!-- Data Pelanggan -->
+          <fieldset>
+            <legend>Data Pelanggan</legend>
+
+            <label for="nama">Nama Pelanggan *</label>
+            <input type="text" id="nama">
+            <small class="error" id="errorNama"></small>
+
+            <label for="whatsapp">Nomor WhatsApp *</label>
+            <input type="tel" id="whatsapp" placeholder="Contoh: 081234567890">
+            <small class="error" id="errorWhatsapp"></small>
+          </fieldset>
+
+          <!-- Data Kendaraan -->
+          <fieldset>
+            <legend>Data Kendaraan</legend>
+
+            <label for="merek">Merek Motor *</label>
+            <input type="text" id="merek" placeholder="Contoh: Honda">
+            <small class="error" id="errorMerek"></small>
+
+            <label for="tipe">Tipe / Model Motor *</label>
+            <input type="text" id="tipe" placeholder="Contoh: Beat">
+            <small class="error" id="errorTipe"></small>
+
+          </fieldset>
+
+          <!-- Informasi Servis -->
+          <fieldset>
+            <legend>Informasi Servis</legend>
+
+            <!-- Pilihan layanan ditambahkan otomatis oleh script.js -->
+            <label for="layanan">Jenis Layanan *</label>
+            <select id="layanan">
+              <option value="">-- Pilih Layanan --</option>
+            </select>
+            <small class="error" id="errorLayanan"></small>
+
+            <label for="tanggal">Tanggal Servis *</label>
+            <input type="date" id="tanggal">
+            <small class="error" id="errorTanggal"></small>
+
+            <label for="jam">Jam Servis *</label>
+            <select id="jam">
+              <option value="">-- Pilih Jam --</option>
+              <option value="08:00">08.00</option>
+              <option value="09:00">09.00</option>
+              <option value="10:00">10.00</option>
+              <option value="11:00">11.00</option>
+              <option value="13:00">13.00</option>
+              <option value="14:00">14.00</option>
+              <option value="15:00">15.00</option>
+              <option value="16:00">16.00</option>
+            </select>
+            <small class="error" id="errorJam"></small>
+
+            <label for="catatan">Catatan Tambahan (opsional)</label>
+            <textarea id="catatan" rows="3"></textarea>
+          </fieldset>
+
+          <button type="submit" class="btn">Kirim Booking</button>
+        </form>
+
+        <!-- Bagian Notifikasi -->
+        <div class="notifikasi" id="notifikasi" style="display: none;"></div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Bagian Footer -->
+  <footer class="footer">
+    <div class="container">
+      <h3>MotoCare</h3>
+      <p>📍 Jl. Contoh No. 10, Indonesia</p>
+      <p>🕗 Buka Senin - Sabtu, 08.00 - 17.00</p>
+      <p>
+        <a href="https://wa.me/6281200000000" target="_blank">💬 WhatsApp</a> |
+        <a href="https://www.instagram.com/" target="_blank">📷 Instagram</a> |
+        <a href="https://www.tiktok.com/" target="_blank">🎵 TikTok</a>
+      </p>
+      <p>&copy; 2026 MotoCare</p>
+    </div>
+  </footer>
+
+  <!-- Library jQuery -->
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <!-- File JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>

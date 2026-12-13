@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Layanan - MotoCare</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Bagian Navbar -->
+  <header class="navbar">
+    <div class="container navbar-isi">
+      <a href="index.html" class="logo">🔧 MotoCare</a>
+
+      <!-- Tombol menu khusus tampilan smartphone -->
+      <button type="button" class="menu-toggle" id="menuToggle" aria-label="Buka menu">☰</button>
+
+      <nav class="nav-menu" id="navMenu">
+        <a href="index.html">Beranda</a>
+        <a href="layanan.html" class="aktif">Layanan</a>
+        <a href="booking.html">Booking Servis</a>
+        <a href="status.html">Status Servis</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!--Menampilkan semua layanan servis motor -->
+    <section class="section">
+      <div class="container">
+        <h1>Layanan Servis Motor</h1>
+        <p>Pilih layanan yang dibutuhkan, lalu tekan tombol Booking.</p>
+
+        <!-- Card layanan -->
+        <div class="grid">
+          <article class="card">
+            <h3>Servis Ringan</h3>
+            <p>Pemeriksaan dan penyetelan dasar untuk perawatan rutin.</p>
+            <p class="harga">Rp60.000</p>
+            <a href="booking.html?layanan=servis-ringan" class="btn">Booking</a>
+          </article>
+
+          <article class="card">
+            <h3>Servis Lengkap</h3>
+            <p>Pemeriksaan menyeluruh pada mesin, rem, dan kelistrikan.</p>
+            <p class="harga">Rp200.000</p>
+            <a href="booking.html?layanan=servis-lengkap" class="btn">Booking</a>
+          </article>
+
+          <article class="card">
+            <h3>Ganti Oli</h3>
+            <p>Penggantian oli mesin agar performa motor tetap terjaga.</p>
+            <p class="harga">Rp55.000</p>
+            <a href="booking.html?layanan=ganti-oli" class="btn">Booking</a>
+          </article>
+
+          <article class="card">
+            <h3>Servis Rem</h3>
+            <p>Pembersihan, penyetelan, dan pengecekan kampas rem.</p>
+            <p class="harga">Rp40.000</p>
+            <a href="booking.html?layanan=servis-rem" class="btn">Booking</a>
+          </article>
+
+          <article class="card">
+            <h3>Servis CVT</h3>
+            <p>Pembersihan dan pemeriksaan komponen CVT motor matic.</p>
+            <p class="harga">Rp85.000</p>
+            <a href="booking.html?layanan=servis-cvt" class="btn">Booking</a>
+          </article>
+
+          <article class="card">
+            <h3>Tune Up</h3>
+            <p>Penyetelan mesin agar tarikan kembali optimal.</p>
+            <p class="harga">Rp100.000</p>
+            <a href="booking.html?layanan=tune-up" class="btn">Booking</a>
+          </article>
+
+          <article class="card">
+            <h3>Ganti Ban</h3>
+            <p>Jasa bongkar pasang ban depan atau belakang (belum termasuk ban).</p>
+            <p class="harga">Rp35.000</p>
+            <a href="booking.html?layanan=ganti-ban" class="btn">Booking</a>
+          </article>
+
+          <article class="card">
+            <h3>Servis Aki dan Kelistrikan</h3>
+            <p>Pengecekan aki, pengisian, lampu, dan klakson.</p>
+            <p class="harga">Rp60.000</p>
+            <a href="booking.html?layanan=servis-aki" class="btn">Booking</a>
+          </article>
+
+          <article class="card">
+            <h3>Servis Injeksi</h3>
+            <p>Pembersihan injektor agar pembakaran kembali lancar.</p>
+            <p class="harga">Rp85.000</p>
+            <a href="booking.html?layanan=servis-injeksi" class="btn">Booking</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Bagian Footer -->
+  <footer class="footer">
+    <div class="container">
+      <h3>MotoCare</h3>
+      <p>📍 Jl. Contoh No. 10, Indonesia</p>
+      <p>🕗 Buka Senin - Sabtu, 08.00 - 17.00</p>
+      <p>
+        <a href="https://wa.me/6281200000000" target="_blank">💬 WhatsApp</a> |
+        <a href="https://www.instagram.com/" target="_blank">📷 Instagram</a> |
+        <a href="https://www.tiktok.com/" target="_blank">🎵 TikTok</a>
+      </p>
+      <p>&copy; 2026 MotoCare</p>
+    </div>
+  </footer>
+
+  <!-- Library jQuery -->
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <!-- File JavaScript utama: menjalankan menu di smartphone -->
+  <script src="script.js"></script>
+</body>
+</html>

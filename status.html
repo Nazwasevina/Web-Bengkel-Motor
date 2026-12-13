@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Status Servis - MotoCare</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Bagian Navbar -->
+  <header class="navbar">
+    <div class="container navbar-isi">
+      <a href="index.html" class="logo">🔧 MotoCare</a>
+
+      <!-- Tombol menu khusus tampilan smartphone -->
+      <button type="button" class="menu-toggle" id="menuToggle" aria-label="Buka menu">☰</button>
+
+      <nav class="nav-menu" id="navMenu">
+        <a href="index.html">Beranda</a>
+        <a href="layanan.html">Layanan</a>
+        <a href="booking.html">Booking Servis</a>
+        <a href="status.html" class="aktif">Status Servis</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- Bagian Status Servis -->
+    <section class="section">
+      <div class="container">
+        <h1>Status Servis</h1>
+
+        <!-- Kolom pencarian berdasarkan nama booking -->
+        <label for="cariNama">Cari Nama Booking</label>
+        <input type="search" id="cariNama" placeholder="Ketik Nama booking">
+
+        <!-- Pesan jika data kosong atau tidak ditemukan -->
+        <p id="pesanKosong" class="pesan-kosong" style="display: none;">Belum ada data booking.</p>
+
+        <!-- Card booking diisi otomatis oleh script.js -->
+        <div class="grid" id="daftarBooking"></div>
+      </div>
+    </section>
+
+    <!-- Menampilkan riwayat pesanan -->
+    <section class="section section-abu">
+      <div class="container">
+        <h2>Riwayat Booking</h2>
+
+        <!-- Agar tabel bisa digeser di smartphone -->
+        <div class="tabel-wrapper">
+          <table>
+            <thead>
+              <tr>
+                <th>Kode Booking</th>
+                <th>Tanggal Pemesanan</th>
+                <th>Nama</th>
+                <th>Kendaraan</th>
+                <th>Jenis Layanan</th>
+                <th>Jadwal Servis</th>
+                <th>Catatan</th>
+                <th>Status Servis</th>
+              </tr>
+            </thead>
+            <!-- Baris tabel diisi otomatis oleh script.js -->
+            <tbody id="tabelRiwayat"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Bagian Footer -->
+  <footer class="footer">
+    <div class="container">
+      <h3>MotoCare</h3>
+      <p>📍 Jl. Contoh No. 10, Indonesia</p>
+      <p>🕗 Buka Senin - Sabtu, 08.00 - 17.00</p>
+      <p>
+        <a href="https://wa.me/6281200000000" target="_blank">💬 WhatsApp</a> |
+        <a href="https://www.instagram.com/" target="_blank">📷 Instagram</a> |
+        <a href="https://www.tiktok.com/" target="_blank">🎵 TikTok</a>
+      </p>
+      <p>&copy; 2026 MotoCare</p>
+    </div>
+  </footer>
+
+  <!-- Library jQuery -->
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <!-- File JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>
